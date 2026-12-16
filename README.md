@@ -27,7 +27,7 @@
 
 ## 3. ბმულების ჩაწერა
 1. `main.js`-ის თავში ჩაწერე Netlify-ის მისამართი.
-2. თუ Netlify-ის მისამართი `https://qvevris-saxli.netlify.app`-ისგან განსხვავდება, შეცვალე ის ყველა `.html` ფაილში, `sitemap.xml`-სა და `robots.txt`-ში.
+2. თუ Netlify-ის მისამართი `https://qvevri-saxli.netlify.app`-ისგან განსხვავდება, შეცვალე ის ყველა `.html` ფაილში, `sitemap.xml`-სა და `robots.txt`-ში.
 3. GitHub-ზე ცვლილებების შენახვის შემდეგ Netlify თავად განაახლებს საიტს.
 
 ## შენიშვნა

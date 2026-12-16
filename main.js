@@ -1,7 +1,7 @@
 /* ▼▼▼ აქ ჩაწერე შენი ბმულები (ერთხელ, ყველა გვერდზე შეიცვლება) ▼▼▼ */
 const PROJECT_LINKS = {
   github: 'https://github.com/lukamalania88/qvevri-site',   // მაგ.: 'https://github.com/username/qvevri-site'
-  netlify: ''   // მაგ.: 'https://my-site.netlify.app'
+  netlify: 'https://qvevri-saxli.netlify.app'   // მაგ.: 'https://my-site.netlify.app'
 };
 /* ▲▲▲ */
 
